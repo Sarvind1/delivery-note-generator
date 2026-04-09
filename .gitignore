@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Test outputs - PDFs, CSVs, XLSX test files
+*.pdf
+*.csv
+*.xlsx
+~$*.xlsx
+
+# Large archived dependencies
+*.zip
+function.zip
+weasyprint-layer*.zip
+
+# Large font files
+*.ttf
+*.otf
+
+# Lambda build artifacts
+layer-rebuild/
+package/
+
+# Local settings
+.claude/settings.local.json
+
+# Misc
+.vscode/
+*.log
